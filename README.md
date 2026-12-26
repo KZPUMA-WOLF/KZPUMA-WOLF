@@ -8,14 +8,16 @@ Centro de control para jugar y hacer streaming en Windows 10 y 11 (64 bits). Lee
 
 ## Descargar
 
-- [Instalador, en Releases](https://github.com/KZPUMA-WOLF/KZPUM-WOLF/releases/latest)
+- [Instalador, en Releases](https://github.com/KZPUMA-WOLF/KZPUMA-WOLF/releases/latest)
 - [Web oficial](https://kzpuma.netlify.app)
 
-SHA-256 del instalador 3.2.0:
+SHA-256 del instalador 3.3.0:
 
 ```
-ea729bf0886a7a5e1f361490c8f296b41724299a5a2847f29610cc3eb3d61ad5
+c4ddebc7c701cb325ece30665cb098478b2e4c1393258eab18826e4ce5237535
 ```
+
+WOLF está en español, inglés, portugués de Brasil, francés y alemán. Sigue el idioma de Windows y se cambia en AJUSTES > GENERAL.
 
 El instalador no lleva firma digital, así que Windows puede mostrar un aviso al abrirlo. Comprueba el SHA-256 antes de instalar. WOLF pide permiso de administrador porque muchos ajustes lo necesitan.
 
